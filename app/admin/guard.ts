@@ -1,0 +1,1 @@
+import { cookies } from 'next/headers'; import { redirect } from 'next/navigation'; export function requireAdmin(){ const token=cookies().get('admin')?.value; if(token!=='ok') redirect('/admin/login'); }

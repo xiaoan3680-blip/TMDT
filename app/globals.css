@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --bg: 255 255 255; --fg: 17 24 39; }
+html, body { height: 100%; }
+body { color: rgb(var(--fg)); background: rgb(var(--bg)); }
+.btn { @apply inline-flex items-center justify-center rounded-md border px-4 py-2 text-sm font-medium transition; }
+.btn-primary { @apply bg-black text-white hover:bg-gray-800; }
+.btn-outline { @apply border-gray-300 text-gray-800 hover:bg-gray-100; }
+.card { @apply rounded-xl border border-gray-200 bg-white p-4 shadow-sm; }
+.muted { @apply text-gray-500; }
+.prose h1 { @apply text-2xl font-bold; }
+.prose h2 { @apply text-xl font-semibold; }
+.prose p { @apply my-2; }
