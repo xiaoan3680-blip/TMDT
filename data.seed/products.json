@@ -1,0 +1,383 @@
+{
+  "products": [
+    {
+      "id": "p1",
+      "slug": "tai-nghe-bluetooth-anc-x100",
+      "name": "Tai nghe Bluetooth ANC X100",
+      "description": "Tai nghe không dây chống ồn chủ động, pin 35h, sạc nhanh USB‑C.",
+      "category": "Âm thanh",
+      "tags": [
+        "ANC",
+        "Bluetooth 5.3"
+      ],
+      "image": "https://images.unsplash.com/photo-1518441902117-f26f88fbead1?q=80&w=1600&auto=format&fit=crop",
+      "rating": 4.5,
+      "review_count": 128,
+      "offers": [
+        {
+          "retailer": "Shopee",
+          "price": 1290000,
+          "currency": "VND",
+          "affiliate_url": "https://example.com/shopee?affid=YOUR_ID&sku=x100",
+          "last_updated": "2025-08-01"
+        },
+        {
+          "retailer": "Lazada",
+          "price": 1250000,
+          "currency": "VND",
+          "affiliate_url": "https://example.com/lazada?affid=YOUR_ID&sku=x100",
+          "last_updated": "2025-08-01"
+        },
+        {
+          "retailer": "Tiki",
+          "price": 1320000,
+          "currency": "VND",
+          "affiliate_url": "https://example.com/tiki?affid=YOUR_ID&sku=x100",
+          "last_updated": "2025-08-01"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "slug": "robot-hut-bui-lidar-pro",
+      "name": "Robot hút bụi LiDAR Pro",
+      "description": "Bản đồ 3D, điều hướng LiDAR, lực hút 4000Pa, tự đổ rác.",
+      "category": "Nhà thông minh",
+      "tags": [
+        "Robot hút bụi",
+        "LiDAR"
+      ],
+      "image": "https://images.unsplash.com/photo-1584624275493-5984992b5fd2?q=80&w=1600&auto=format&fit=crop",
+      "rating": 4.7,
+      "review_count": 96,
+      "offers": [
+        {
+          "retailer": "Shopee",
+          "price": 6900000,
+          "currency": "VND",
+          "affiliate_url": "https://example.com/shopee?affid=YOUR_ID&sku=rbp",
+          "last_updated": "2025-08-01"
+        },
+        {
+          "retailer": "Tiki",
+          "price": 7150000,
+          "currency": "VND",
+          "affiliate_url": "https://example.com/tiki?affid=YOUR_ID&sku=rbp",
+          "last_updated": "2025-08-01"
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "slug": "ban-phim-co-75-hot-swap",
+      "name": "Bàn phím cơ 75% hot‑swap",
+      "description": "Kết nối 3 chế độ, foam tiêu âm, keycap PBT, đèn RGB.",
+      "category": "PC Gear",
+      "tags": [
+        "Bàn phím",
+        "Hot-swap"
+      ],
+      "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?q=80&w=1600&auto=format&fit=crop",
+      "rating": 4.4,
+      "review_count": 54,
+      "offers": [
+        {
+          "retailer": "Lazada",
+          "price": 1590000,
+          "currency": "VND",
+          "affiliate_url": "https://example.com/lazada?affid=YOUR_ID&sku=k75",
+          "last_updated": "2025-08-01"
+        },
+        {
+          "retailer": "Amazon",
+          "price": 79.9,
+          "currency": "USD",
+          "affiliate_url": "https://example.com/amazon?tag=YOUR_TAG&sku=k75",
+          "last_updated": "2025-08-01"
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "slug": "iphone-15-pro-128gb",
+      "name": "iPhone 15 Pro 128GB",
+      "description": "Chip A17 Pro, khung Titanium, USB‑C, camera Pro.",
+      "category": "Điện thoại",
+      "tags": [
+        "iOS",
+        "5G"
+      ],
+      "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?q=80&w=1600&auto=format&fit=crop",
+      "rating": 4.8,
+      "review_count": 221,
+      "offers": [
+        {
+          "retailer": "Shopee",
+          "price": 26990000,
+          "currency": "VND",
+          "affiliate_url": "https://example.com/shopee?sku=ip15pro&affid=YOUR_ID",
+          "last_updated": "2025-09-01"
+        },
+        {
+          "retailer": "Lazada",
+          "price": 26800000,
+          "currency": "VND",
+          "affiliate_url": "https://example.com/lazada?sku=ip15pro&affid=YOUR_ID",
+          "last_updated": "2025-09-01"
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "slug": "macbook-air-m3-13",
+      "name": "MacBook Air M3 13”",
+      "description": "Mỏng nhẹ, pin lâu, màn Liquid Retina, chip Apple M3.",
+      "category": "Laptop",
+      "tags": [
+        "macOS",
+        "M3"
+      ],
+      "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?q=80&w=1600&auto=format&fit=crop",
+      "rating": 4.7,
+      "review_count": 180,
+      "offers": [
+        {
+          "retailer": "Tiki",
+          "price": 26990000,
+          "currency": "VND",
+          "affiliate_url": "https://example.com/tiki?sku=mba13m3&affid=YOUR_ID",
+          "last_updated": "2025-09-02"
+        },
+        {
+          "retailer": "Amazon",
+          "price": 1149.0,
+          "currency": "USD",
+          "affiliate_url": "https://example.com/amazon?tag=YOUR_TAG&sku=mba13m3",
+          "last_updated": "2025-09-02"
+        }
+      ]
+    },
+    {
+      "id": "p6",
+      "slug": "may-anh-mirrorless-x10",
+      "name": "Máy ảnh mirrorless X10",
+      "description": "Cảm biến APS‑C, quay 4K, AF nhanh, ống kính đa dụng.",
+      "category": "Máy ảnh",
+      "tags": [
+        "Mirrorless",
+        "4K"
+      ],
+      "image": "https://images.unsplash.com/photo-1519183071298-a2962eade1c3?q=80&w=1600&auto=format&fit=crop",
+      "rating": 4.6,
+      "review_count": 87,
+      "offers": [
+        {
+          "retailer": "Lazada",
+          "price": 15990000,
+          "currency": "VND",
+          "affiliate_url": "https://example.com/lazada?sku=x10&affid=YOUR_ID",
+          "last_updated": "2025-09-02"
+        }
+      ]
+    },
+    {
+      "id": "p7",
+      "slug": "noi-chien-khong-dau-5l",
+      "name": "Nồi chiên không dầu 5L",
+      "description": "Công suất 1500W, chống dính, hẹn giờ, dễ vệ sinh.",
+      "category": "Đồ gia dụng",
+      "tags": [
+        "Kitchen"
+      ],
+      "image": "https://images.unsplash.com/photo-1586201375754-1421e0aa2ff7?q=80&w=1600&auto=format&fit=crop",
+      "rating": 4.5,
+      "review_count": 340,
+      "offers": [
+        {
+          "retailer": "Shopee",
+          "price": 1490000,
+          "currency": "VND",
+          "affiliate_url": "https://example.com/shopee?sku=airfryer5l&affid=YOUR_ID",
+          "last_updated": "2025-09-03"
+        }
+      ]
+    },
+    {
+      "id": "p8",
+      "slug": "serum-vitamin-c-bright",
+      "name": "Serum Vitamin C Bright",
+      "description": "Dưỡng sáng, mờ thâm, kết cấu thấm nhanh.",
+      "category": "Làm đẹp",
+      "tags": [
+        "Serum"
+      ],
+      "image": "https://images.unsplash.com/photo-1585238342028-4bbc2c1f76f9?q=80&w=1600&auto=format&fit=crop",
+      "rating": 4.4,
+      "review_count": 512,
+      "offers": [
+        {
+          "retailer": "Tiki",
+          "price": 299000,
+          "currency": "VND",
+          "affiliate_url": "https://example.com/tiki?sku=serumc&affid=YOUR_ID",
+          "last_updated": "2025-09-03"
+        }
+      ]
+    },
+    {
+      "id": "p9",
+      "slug": "giay-sneaker-classic",
+      "name": "Giày sneaker Classic",
+      "description": "Thiết kế tối giản, đế êm, phù hợp đi hằng ngày.",
+      "category": "Thời trang",
+      "tags": [
+        "Sneaker"
+      ],
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=1600&auto=format&fit=crop",
+      "rating": 4.3,
+      "review_count": 210,
+      "offers": [
+        {
+          "retailer": "Shopee",
+          "price": 690000,
+          "currency": "VND",
+          "affiliate_url": "https://example.com/shopee?sku=sneaker&affid=YOUR_ID",
+          "last_updated": "2025-09-04"
+        }
+      ]
+    },
+    {
+      "id": "p10",
+      "slug": "dong-ho-the-thao-pro",
+      "name": "Đồng hồ thể thao Pro",
+      "description": "GPS, đo nhịp tim, chống nước 5ATM, pin 14 ngày.",
+      "category": "Thể thao",
+      "tags": [
+        "Smartwatch"
+      ],
+      "image": "https://images.unsplash.com/photo-1546484959-f9a53db89f3b?q=80&w=1600&auto=format&fit=crop",
+      "rating": 4.6,
+      "review_count": 145,
+      "offers": [
+        {
+          "retailer": "Lazada",
+          "price": 2490000,
+          "currency": "VND",
+          "affiliate_url": "https://example.com/lazada?sku=sportwatch&affid=YOUR_ID",
+          "last_updated": "2025-09-04"
+        }
+      ]
+    },
+    {
+      "id": "p11",
+      "slug": "camera-hanh-trinh-4k",
+      "name": "Camera hành trình 4K",
+      "description": "Cảm biến Sony, góc rộng 170°, ghi hình ban đêm.",
+      "category": "Phụ kiện xe",
+      "tags": [
+        "Car",
+        "4K"
+      ],
+      "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=1600&auto=format&fit=crop",
+      "rating": 4.5,
+      "review_count": 77,
+      "offers": [
+        {
+          "retailer": "Tiki",
+          "price": 1790000,
+          "currency": "VND",
+          "affiliate_url": "https://example.com/tiki?sku=carcam4k&affid=YOUR_ID",
+          "last_updated": "2025-09-02"
+        }
+      ]
+    },
+    {
+      "id": "p12",
+      "slug": "xe-day-em-be-compact",
+      "name": "Xe đẩy em bé Compact",
+      "description": "Gập gọn một tay, khung nhôm, mái che UV.",
+      "category": "Mẹ & Bé",
+      "tags": [
+        "Baby"
+      ],
+      "image": "https://images.unsplash.com/photo-1617957771979-6e3874ca7c44?q=80&w=1600&auto=format&fit=crop",
+      "rating": 4.7,
+      "review_count": 98,
+      "offers": [
+        {
+          "retailer": "Shopee",
+          "price": 2390000,
+          "currency": "VND",
+          "affiliate_url": "https://example.com/shopee?sku=stroller&affid=YOUR_ID",
+          "last_updated": "2025-09-01"
+        }
+      ]
+    },
+    {
+      "id": "p13",
+      "slug": "sach-thoi-quen-nguyen-tu",
+      "name": "Sách: Thói quen Nguyên tử",
+      "description": "Atomic Habits – phiên bản tiếng Việt.",
+      "category": "Sách",
+      "tags": [
+        "Self-help"
+      ],
+      "image": "https://images.unsplash.com/photo-1512820790803-83ca734da794?q=80&w=1600&auto=format&fit=crop",
+      "rating": 4.9,
+      "review_count": 2500,
+      "offers": [
+        {
+          "retailer": "Tiki",
+          "price": 129000,
+          "currency": "VND",
+          "affiliate_url": "https://example.com/tiki?sku=atomic&affid=YOUR_ID",
+          "last_updated": "2025-09-03"
+        }
+      ]
+    },
+    {
+      "id": "p14",
+      "slug": "bo-phat-wifi-ax1800",
+      "name": "Bộ phát Wi‑Fi AX1800",
+      "description": "Chuẩn Wi‑Fi 6, MU‑MIMO, OFDMA, quản lý app.",
+      "category": "Thiết bị mạng",
+      "tags": [
+        "Wi-Fi 6"
+      ],
+      "image": "https://images.unsplash.com/photo-1585079779834-4f2f0b3f6a43?q=80&w=1600&auto=format&fit=crop",
+      "rating": 4.4,
+      "review_count": 430,
+      "offers": [
+        {
+          "retailer": "Lazada",
+          "price": 1190000,
+          "currency": "VND",
+          "affiliate_url": "https://example.com/lazada?sku=ax1800&affid=YOUR_ID",
+          "last_updated": "2025-09-03"
+        }
+      ]
+    },
+    {
+      "id": "p15",
+      "slug": "ghe-gaming-ergonomic",
+      "name": "Ghế gaming Ergonomic",
+      "description": "Tựa lưng cong, đệm dày, ngả 155°, tay 4D.",
+      "category": "Gaming",
+      "tags": [
+        "Chair"
+      ],
+      "image": "https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&w=1600&auto=format&fit=crop",
+      "rating": 4.5,
+      "review_count": 310,
+      "offers": [
+        {
+          "retailer": "Shopee",
+          "price": 3290000,
+          "currency": "VND",
+          "affiliate_url": "https://example.com/shopee?sku=gamingchair&affid=YOUR_ID",
+          "last_updated": "2025-09-02"
+        }
+      ]
+    }
+  ]
+}

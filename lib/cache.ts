@@ -1,0 +1,1 @@
+import { unstable_cache, revalidateTag } from 'next/cache'; export function cacheByTag<T>(key:string[],tags:string[],fn:()=>Promise<T>){return unstable_cache(fn,key,{tags});} export { revalidateTag };
